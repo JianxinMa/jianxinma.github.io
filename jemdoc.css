@@ -49,6 +49,11 @@ body {
     padding-left: 2em;
 }
 
+/* <picture> is a pure wrapper here: let the inner <img> lay out exactly as before */
+picture {
+    display: contents;
+}
+
 .profile-photo img {
     display: block;
     width: 200px;
